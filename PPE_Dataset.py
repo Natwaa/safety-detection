@@ -1,6 +1,6 @@
 from roboflow import Roboflow
 
-rf = Roboflow(api_key="x4MGxrBP5W0pFdNcidD6")
+rf = Roboflow(api_key="YOUR_API_KEY_HERE")  # Replace with your actual API key
 
 project = rf.workspace("natwaras-workspace").project("ppe-detection-qlq3d-ooyrk")
 
